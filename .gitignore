@@ -1,0 +1,13 @@
+# Local build output, not Rainmeter source files
+/dist/
+/build/
+/*.rmskin
+/SHA256SUMS.txt
+
+# OS and editor state
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.code-workspace
+*.swp
+*~
