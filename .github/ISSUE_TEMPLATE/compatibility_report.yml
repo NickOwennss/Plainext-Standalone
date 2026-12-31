@@ -1,6 +1,7 @@
 name: Compatibility report · Отчёт о совместимости
 description: Share test results, even if everything works. / Сообщите о результатах теста, даже если всё работает.
 title: '[Compatibility] '
+labels: ["compatibility"]
 body:
 - type: markdown
   attributes:

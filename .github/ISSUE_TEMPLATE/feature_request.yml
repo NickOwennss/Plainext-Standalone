@@ -1,6 +1,7 @@
 name: Feature request · Предложить улучшение
 description: Suggest a change to the skin. / Предложите изменение скина.
 title: '[Feature] '
+labels: ["enhancement"]
 body:
 - type: markdown
   attributes:
