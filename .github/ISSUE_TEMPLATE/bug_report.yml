@@ -1,0 +1,117 @@
+name: Bug report · Сообщить об ошибке
+description: Describe a problem and how to reproduce it. / Опишите ошибку и как её повторить.
+title: '[Bug] '
+body:
+- type: markdown
+  attributes:
+    value: '**English or Russian · Можно писать по-русски или по-английски.**
+
+
+      Reports are public. Remove usernames, PC names and private paths from screenshots and logs.
+
+
+      Отчёты публичны. Скройте имена пользователей, названия ПК и личные пути на скриншотах и в журналах.'
+- type: input
+  id: version
+  attributes:
+    label: Plainext Standalone
+    description: Use the release tag if known, e.g. v1.4.3.1-beta.1. / Укажите тег релиза, если он известен, например v1.4.3.1-beta.1.
+  validations:
+    required: true
+- type: dropdown
+  id: module
+  attributes:
+    label: Affected area / Где возникла ошибка
+    options:
+    - Installation / Установка
+    - CPU
+    - RAM / SWAP
+    - GPU / VRAM
+    - Temperatures / Температуры
+    - Processes / Процессы
+    - Drives / Диски
+    - Network / Сеть
+    - Settings / Настройки
+    - Layout / Отображение
+    - Other / Другое
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: What happened? / Что произошло?
+    description: You can attach screenshots here. / Сюда можно прикрепить скриншоты.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce / Как повторить
+    description: Start with the last action before the issue if the exact steps are unknown. / Если точные шаги неизвестны, укажите последнее действие перед ошибкой.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior / Ожидаемый результат
+  validations:
+    required: false
+- type: dropdown
+  id: windows
+  attributes:
+    label: Windows
+    options:
+    - Windows 11
+    - Windows 10
+    - Other / Другая версия
+  validations:
+    required: true
+- type: input
+  id: rainmeter
+  attributes:
+    label: Rainmeter version / Версия Rainmeter
+    description: About → Version / О программе → Версия
+  validations:
+    required: true
+- type: dropdown
+  id: install
+  attributes:
+    label: Installation / Установка
+    options:
+    - RMSKIN
+    - ZIP
+    - Source / Исходники
+    - Other or unknown / Другое или не знаю
+  validations:
+    required: false
+- type: input
+  id: cpu
+  attributes:
+    label: CPU / Процессор
+  validations:
+    required: false
+- type: input
+  id: gpu
+  attributes:
+    label: GPU / Видеокарты
+    description: Include integrated graphics if enabled. / Укажите и встроенную графику, если она включена.
+  validations:
+    required: false
+- type: dropdown
+  id: lhm
+  attributes:
+    label: LibreHardwareMonitor
+    options:
+    - Running / Запущен
+    - Not running / Не запущен
+    - Not installed / Не установлен
+    - Unknown / Не знаю
+  validations:
+    required: false
+- type: textarea
+  id: log
+  attributes:
+    label: Rainmeter log / Журнал Rainmeter
+    description: Relevant lines only. / Только строки, относящиеся к ошибке.
+  validations:
+    required: false

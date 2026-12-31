@@ -1,0 +1,52 @@
+name: Feature request · Предложить улучшение
+description: Suggest a change to the skin. / Предложите изменение скина.
+title: '[Feature] '
+body:
+- type: markdown
+  attributes:
+    value: '**English or Russian · Можно писать по-русски или по-английски.**
+
+
+      Reports are public. Remove usernames, PC names and private paths from screenshots and logs.
+
+
+      Отчёты публичны. Скройте имена пользователей, названия ПК и личные пути на скриншотах и в журналах.'
+- type: dropdown
+  id: category
+  attributes:
+    label: Category / Категория
+    options:
+    - Installation / Установка
+    - CPU
+    - RAM / SWAP
+    - GPU / VRAM
+    - Temperatures / Температуры
+    - Processes / Процессы
+    - Drives / Диски
+    - Network / Сеть
+    - Settings / Настройки
+    - Layout / Отображение
+    - Other / Другое
+  validations:
+    required: true
+- type: textarea
+  id: problem
+  attributes:
+    label: Use case / Задача
+    description: What are you trying to do? / Что вы хотите сделать и что сейчас мешает?
+  validations:
+    required: true
+- type: textarea
+  id: idea
+  attributes:
+    label: Proposed change / Предложение
+    description: Describe how it should work. / Опишите, как это должно работать.
+  validations:
+    required: true
+- type: textarea
+  id: examples
+  attributes:
+    label: Examples / Примеры
+    description: Attach a mockup or screenshot if helpful. / При желании приложите макет или скриншот.
+  validations:
+    required: false

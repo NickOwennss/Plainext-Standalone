@@ -1,0 +1,194 @@
+name: Compatibility report · Отчёт о совместимости
+description: Share test results, even if everything works. / Сообщите о результатах теста, даже если всё работает.
+title: '[Compatibility] '
+body:
+- type: markdown
+  attributes:
+    value: '**English or Russian · Можно писать по-русски или по-английски.**
+
+
+      Reports are public. Remove usernames, PC names and private paths from screenshots and logs.
+
+
+      Отчёты публичны. Скройте имена пользователей, названия ПК и личные пути на скриншотах и в журналах.'
+- type: input
+  id: version
+  attributes:
+    label: Plainext Standalone
+    description: Use the release tag if known, e.g. v1.4.3.1-beta.1. / Укажите тег релиза, если он известен, например v1.4.3.1-beta.1.
+  validations:
+    required: true
+- type: dropdown
+  id: windows
+  attributes:
+    label: Windows
+    options:
+    - Windows 11
+    - Windows 10
+    - Other / Другая версия
+  validations:
+    required: true
+- type: input
+  id: rainmeter
+  attributes:
+    label: Rainmeter version / Версия Rainmeter
+    description: About → Version / О программе → Версия
+  validations:
+    required: true
+- type: dropdown
+  id: install
+  attributes:
+    label: Installation / Установка
+    options:
+    - RMSKIN
+    - ZIP
+    - Source / Исходники
+    - Other or unknown / Другое или не знаю
+  validations:
+    required: false
+- type: input
+  id: cpu
+  attributes:
+    label: CPU / Процессор
+  validations:
+    required: false
+- type: input
+  id: gpu
+  attributes:
+    label: GPU / Видеокарты
+    description: Include integrated graphics if enabled. / Укажите и встроенную графику, если она включена.
+  validations:
+    required: false
+- type: input
+  id: screen
+  attributes:
+    label: Resolution and scaling / Разрешение и масштаб
+    description: 'Example / Пример: 1920 × 1080, 125%'
+  validations:
+    required: false
+- type: dropdown
+  id: lhm
+  attributes:
+    label: LibreHardwareMonitor
+    options:
+    - Running / Запущен
+    - Not running / Не запущен
+    - Not installed / Не установлен
+    - Unknown / Не знаю
+  validations:
+    required: false
+- type: dropdown
+  id: install-result
+  attributes:
+    label: Installation / Установка и запуск
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: true
+- type: dropdown
+  id: cpu-result
+  attributes:
+    label: CPU
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: dropdown
+  id: ram-result
+  attributes:
+    label: RAM / SWAP
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: dropdown
+  id: gpu-result
+  attributes:
+    label: GPU / VRAM
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: dropdown
+  id: cpu-temp
+  attributes:
+    label: CPU temperature / Температура CPU
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: dropdown
+  id: gpu-temp
+  attributes:
+    label: GPU temperature / Температура GPU
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: dropdown
+  id: disks
+  attributes:
+    label: Drives / Диски
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: dropdown
+  id: settings
+  attributes:
+    label: Settings after refresh / Сохранение настроек
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: dropdown
+  id: layout
+  attributes:
+    label: Layout / Отображение
+    options:
+    - Works / Работает
+    - Partly works / Работает частично
+    - Fails / Не работает
+    - Not tested / Не проверялось
+    - Not applicable / Неприменимо
+  validations:
+    required: false
+- type: textarea
+  id: notes
+  attributes:
+    label: Notes / Комментарии
+    description: Add details or links to related bug reports. / Добавьте подробности или ссылки на отчёты об ошибках.
+  validations:
+    required: false
