@@ -1,30 +1,26 @@
 # Repository layout · Структура репозитория
 
-| Path | Purpose · Назначение |
+[README](../README.md) · [Changelog · История изменений](../CHANGELOG.md)
+
+| Path · Путь | Purpose · Назначение |
 | --- | --- |
-| `src/PlainextStandalone/` | Target for the standalone Rainmeter skin · Исходники автономного скина после импорта |
-| `legacy/Plainext/` | Original module after migration, for reference only · Оригинальный модуль после переноса, только для сравнения |
-| `docs/assets/` | README artwork · Графика для README |
-| `tools/` | Maintainer utilities, not shipped with the skin · Инструменты разработчика, не входят в скин |
-| `dist/` | Local output, ignored by Git · Локальные сборки, не отслеживаются Git |
-| `LICENSE` | Original license · Исходная лицензия |
+| [src/PlainextStandalone/](../src/PlainextStandalone/) | Standalone skin root. Copy only this folder into Rainmeter’s `Skins` directory. · Корневая папка скина. В каталог `Skins` нужно копировать только её. |
+| [legacy/](../legacy/) | Original JaxCore files for reference. Do not install or package them with Standalone. · Исходные файлы JaxCore для сравнения. Не устанавливайте и не упаковывайте их вместе со Standalone. |
+| [docs/assets/](assets/) | README artwork · Иллюстрации для README |
+| [tools/](../tools/) | Maintainer utilities, not part of the skin · Служебные инструменты, не входят в состав скина |
+| `dist/` | Local build output, ignored by Git · Локальные сборки, исключённые из Git |
+| [LICENSE](../LICENSE) | Original MIT license and copyright notice · Исходная лицензия MIT и уведомление об авторских правах |
 
-## Migration · Перенос
+## Standalone
 
-The table describes the target layout, not an installable build. Inspect the root module and `.github/workflows/` before moving files. Do not migrate a root tree containing Standalone changes as if it were the untouched upstream module.
+[Manual installation and smoke test · Ручная установка и проверка](../src/README.md)
 
-Таблица описывает целевую структуру, а не готовую сборку. Перед переносом проверьте, что в корне лежит именно исходный модуль, а не доработанная версия Standalone. Проверьте пути и условия запуска в `.github/workflows/`, особенно автоматическую публикацию при отправке коммита.
+The main configuration is `Plainext.ini`. The settings panel is `Settings/Settings.ini`. Keep `@Resources/` next to `Plainext.ini`: Rainmeter resolves `#@#` relative to the skin root.
 
-From the repository root in PowerShell · Из корня репозитория в PowerShell:
+Основной файл — `Plainext.ini`, панель настроек — `Settings/Settings.ini`. Оставьте `@Resources/` рядом с `Plainext.ini`: Rainmeter определяет путь `#@#` относительно корневой папки скина.
 
-```powershell
-# Preview only · Только просмотр
-./tools/Move-LegacySkin.ps1
-# After checking the source and workflows · После проверки исходников и автоматизации
-./tools/Move-LegacySkin.ps1 -Apply
-git diff --cached --summary
-```
+## Archive · Архив
 
-Expect only 100% renames. The script does not commit, push, tag or publish. Keep the license and credits in place. After importing Standalone, check include paths and load the skin in Rainmeter without JaxCore. Test settings alignment, color controls and the three process row counts separately before merging.
+The original `@Resources/`, `@Start/`, `Core/`, `Main/` and `plainextworkspace.code-workspace` are directly under `legacy/`. The [original README workflow](../legacy/.github/workflows/Dynamic-Readme.yml) is outside the repository’s active `.github/workflows/` directory. The migration is complete. Do not rerun `tools/Move-LegacySkin.ps1`; it describes an earlier layout.
 
-Ожидаются только переименования со сходством 100 %. Скрипт не создаёт коммитов, не отправляет изменения на GitHub и не публикует релиз. Сохраните лицензию и авторство. После импорта Standalone проверьте пути подключаемых файлов, загрузку без JaxCore, выравнивание настроек, выбор цветов и независимое изменение числа строк для CPU, RAM и GPU.
+Оригинальные `@Resources/`, `@Start/`, `Core/`, `Main/` и `plainextworkspace.code-workspace` находятся непосредственно в `legacy/`. [Старый сценарий генерации README](../legacy/.github/workflows/Dynamic-Readme.yml) хранится вне рабочей папки `.github/workflows/`. Перенос завершён. Не запускайте `tools/Move-LegacySkin.ps1` повторно: он рассчитан на прежнюю структуру.
