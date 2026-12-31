@@ -1,15 +1,18 @@
 <div align="center">
 
-# Plainext Standalone
+<img src="./docs/assets/Plainext-Pure-CLI.svg" width="100%" alt="Plainext Standalone — a Rainmeter skin for Windows. No JaxCore required." />
 
-**A text-only system monitor for your Windows desktop.**  
-One Rainmeter skin. No JaxCore required.
+**A text-only system monitor for your Windows desktop.**
 
 [![Rainmeter](https://img.shields.io/badge/Rainmeter-Skin-2374AB?style=flat-square)](https://www.rainmeter.net/)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square)](https://www.microsoft.com/windows/)
 [![License](https://img.shields.io/badge/License-view%20terms-506070?style=flat-square)](./LICENSE)
 
-[English](#english) · [Русский](#ru) · [Releases](https://github.com/NickOwennss/Plainext/releases) · [Original project](https://github.com/Jax-Core/Plainext)
+[English](#english) · [Русский](#ru) · [Releases](https://github.com/NickOwennss/Plainext-Standalone/releases) · [Original project](https://github.com/Jax-Core/Plainext)
+
+<a href="./docs/assets/Plainext-Desktop.svg"><img src="./docs/assets/Plainext-Desktop.svg" width="100%" alt="Full desktop preview: Plainext on the right shows CPU, RAM, GPU, processes, disks, uptime, network, Recycle Bin and hardware details." /></a>
+
+<sub>Desktop mockup with sample data. Plainext is on the right. · Макет с демонстрационными данными. Скин Plainext — справа.</sub>
 
 </div>
 
@@ -35,7 +38,7 @@ This independent fork of [Jax-Core/Plainext](https://github.com/Jax-Core/Plainex
 ### Install
 
 > [!IMPORTANT]
-> Use a **Standalone** package from [this fork’s Releases](https://github.com/NickOwennss/Plainext/releases). **Code → Download ZIP** downloads the repository, which may contain the original JaxCore module. If no Standalone package is listed, there is no installer to download from this fork yet.
+> Use a **Standalone** package from [this fork’s Releases](https://github.com/NickOwennss/Plainext-Standalone/releases). **Code → Download ZIP** downloads the repository, which may contain the original JaxCore module. If no Standalone package is listed, there is no installer to download from this fork yet.
 
 1. Install and start [Rainmeter](https://www.rainmeter.net/) on Windows 10 or 11.
 2. Under **Assets**, download the Standalone `.rmskin` file. If it comes inside a ZIP, extract it first.
@@ -84,7 +87,7 @@ For builds that use its web server, start LibreHardwareMonitor and enable **Opti
 ### Установка
 
 > [!IMPORTANT]
-> Ищите сборку **Standalone** в [релизах этого форка](https://github.com/NickOwennss/Plainext/releases). Кнопка **Code → Download ZIP** скачивает исходники репозитория, среди которых может быть оригинальный модуль JaxCore. Если сборки Standalone в релизах нет, установщик в этом форке пока не опубликован.
+> Ищите сборку **Standalone** в [релизах этого форка](https://github.com/NickOwennss/Plainext-Standalone/releases). Кнопка **Code → Download ZIP** скачивает исходники репозитория, среди которых может быть оригинальный модуль JaxCore. Если сборки Standalone в релизах нет, установщик в этом форке пока не опубликован.
 
 1. Установите и запустите [Rainmeter](https://www.rainmeter.net/) в Windows 10 или 11.
 2. В разделе **Assets** скачайте файл Standalone с расширением `.rmskin`. Если он упакован в ZIP, сначала распакуйте архив.

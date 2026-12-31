@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1568" height="566" viewBox="0 0 1568 566" role="img" aria-labelledby="title desc">
+  <title id="title">Plainext Standalone — Rainmeter skin</title>
+  <desc id="desc">System monitoring for Windows. No JaxCore required. A terminal with example CPU, RAM, GPU, disk and uptime readings.</desc>
+  <defs>
+    <pattern id="slashes" width="12" height="25" patternUnits="userSpaceOnUse"><path d="M-1 26L10 -1M11 26L22 -1" stroke="#333d40" stroke-width="5"/></pattern>
+    <pattern id="lit" width="12" height="25" patternUnits="userSpaceOnUse"><path d="M-1 26L10 -1M11 26L22 -1" stroke="#c1ff69" stroke-width="5"/></pattern>
+    <radialGradient id="glow"><stop stop-color="#89ffb1" stop-opacity=".22"/><stop offset="1" stop-color="#46fda6" stop-opacity="0"/></radialGradient>
+    <g id="bar"><rect width="408" height="25" fill="url(#slashes)"/></g>
+  </defs>
+  <rect x="1" y="1" width="1566" height="564" rx="20" fill="#090b0d" stroke="#273539" stroke-width="2"/>
+  <path d="M847 81V485" stroke="#384438" stroke-width="1.5"/>
+  <g font-family="'Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" fill="#f4f9fa">
+    <g fill="#bfff66" font-weight="bold"><text x="86" y="110" font-size="30">&gt;_</text><text x="133" y="108" font-size="17" letter-spacing="2.5">RAINMETER SKIN</text></g>
+    <text x="80" y="260" font-size="116" font-weight="700" letter-spacing="-8" textLength="496" lengthAdjust="spacingAndGlyphs">Plainext</text>
+    <path fill="#bfff66" d="M581 250h52v10h-52z"/>
+    <text x="87" y="343" font-size="45" letter-spacing="4" fill="#bfff66">standalone</text>
+    <g fill="#cbd5db" font-size="23"><text x="87" y="422">System monitoring for Windows.</text><text x="87" y="460">No JaxCore required.</text></g>
+    <circle cx="905" cy="113" r="23" fill="url(#glow)"/><circle cx="905" cy="113" r="6.5" fill="#bfff66"/>
+    <text x="927" y="120" fill="#c2d3d2" font-size="17">plainext.ini</text>
+    <g fill="#526e69"><circle cx="1436" cy="115" r="5.5"/><circle cx="1452" cy="115" r="5.5"/><circle cx="1468" cy="115" r="5.5"/></g>
+    <path d="M874 144H1504" stroke="#24312f" stroke-width="2"/>
+    <path d="M905 218H1473M905 413H1473" stroke="#414b48" stroke-width="1.7" stroke-dasharray="5 4"/>
+    <g font-size="22" fill="#bfff66" font-weight="bold"><text x="905" y="196">DESKTOP<tspan font-weight="normal" fill="#9cabb3"> / Windows 11</tspan></text>
+      <text x="905" y="262">CPU</text><text x="905" y="303">RAM</text><text x="905" y="345">GPU</text><text x="905" y="386">C:/</text>
+    </g>
+    <g xmlns:xlink="http://www.w3.org/1999/xlink" fill="url(#lit)">
+      <g transform="translate(953 241)"><use xlink:href="#bar"/><rect width="60" height="25"/></g>
+      <g transform="translate(953 282)"><use xlink:href="#bar"/><rect width="186" height="25"/></g>
+      <g transform="translate(953 324)"><use xlink:href="#bar"/><rect width="95" height="25"/></g>
+      <g transform="translate(953 365)"><use xlink:href="#bar"/><rect width="279" height="25"/></g>
+    </g>
+    <g font-size="22" text-anchor="end"><text x="1473" y="262">14.8%</text><text x="1473" y="303">45.7%</text><text x="1473" y="345">23.2%</text><text x="1473" y="386">68.4%</text></g>
+    <g fill="#96a9ad" font-size="19"><text x="905" y="448">Uptime</text><text x="1473" y="448" text-anchor="end">02h 18m 34s</text></g>
+  </g>
+</svg>

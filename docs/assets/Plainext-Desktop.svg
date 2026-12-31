@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1568" height="1162" viewBox="0 0 1568 1162" role="img" aria-labelledby="title desc">
+  <title id="title">Plainext Standalone — full desktop preview</title>
+  <desc id="desc">A clock on the left and the full text monitor on the right. All displayed system, process and network data are illustrative.</desc>
+  <defs>
+    <radialGradient id="wall" cx="17%" cy="78%" r="84%"><stop stop-color="#1b544a"/><stop offset=".38" stop-color="#102f30"/><stop offset=".65" stop-color="#0b1e21"/><stop offset="1" stop-color="#070f13"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="16" r="1.6" fill="#82c7ba" opacity=".13"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white"/><stop offset=".61" stop-color="black"/></linearGradient>
+    <mask id="left"><rect width="1568" height="1162" fill="url(#fade)"/></mask>
+    <linearGradient id="wave" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#7bfbd2" stop-opacity=".055"/><stop offset="1" stop-color="#80e7d4" stop-opacity="0"/></linearGradient>
+    <path id="curve" d="M180 1210C416 858 513 383 799 363"/>
+    <g id="waves"><use xlink:href="#curve"/><use xlink:href="#curve" transform="translate(13 0) skewY(1.5)"/><use xlink:href="#curve" transform="translate(26 0) skewY(3)"/><use xlink:href="#curve" transform="translate(39 0) skewY(4.5)"/><use xlink:href="#curve" transform="translate(52 0) skewY(6)"/></g>
+    <text id="rule" x="0">-----------------------</text>
+    <text id="meter" x="0" fill="#9facaf">////////////////////</text>
+  </defs>
+  <rect width="1568" height="1162" rx="10" fill="url(#wall)"/>
+  <rect width="1568" height="1162" rx="10" fill="url(#dots)" mask="url(#left)"/>
+  <g fill="none" stroke="url(#wave)" stroke-width="1.6"><use xlink:href="#waves"/><use xlink:href="#waves" transform="translate(65 0) skewY(7.5)"/><use xlink:href="#waves" transform="translate(130 0) skewY(15)"/><use xlink:href="#waves" transform="translate(195 0) skewY(22.5)"/><use xlink:href="#waves" transform="translate(260 0) skewY(30)"/><use xlink:href="#waves" transform="translate(325 0) skewY(37.5)"/></g>
+  <text x="364" y="505" text-anchor="middle" fill="#f5fafb" font-family="'Segoe UI Light','Helvetica Neue',Arial,sans-serif" font-weight="200" font-size="130" letter-spacing="-4">10:24</text>
+  <g fill="#f2f7f9" font-family="'Cascadia Mono','DejaVu Sans Mono',monospace" font-size="19.6" xml:space="preserve">
+    <text x="362" y="564" text-anchor="middle" fill="#c8f5eb" letter-spacing="4.5">MON, 01 JAN</text>
+    <g transform="translate(878 0)">
+      <text y="71" font-size="23" font-weight="bold">DESKTOP  user</text>
+      <text y="96">10:24:36 - Mon, 01 Jan 2024</text>
+      <text y="118">Windows 11 64 bits <tspan fill="#a5b2b4">XXH2 XXXXX.XXXX</tspan></text>
+      <use xlink:href="#rule" y="140"/>
+      <text y="162">CPU<tspan x="295">14.800%  |  42°C</tspan></text><use xlink:href="#meter" x="47" y="162"/><text x="47" y="162">///</text>
+      <text y="184">Physical.6 Virtual.12</text>
+      <text y="206">browser<tspan x="307">| 4.1%</tspan></text>
+      <text y="228">desktop<tspan x="307">| 2.7%</tspan></text>
+      <text y="250">editor<tspan x="307">| 2.0%</tspan></text>
+      <text y="272">terminal<tspan x="307">| 1.6%</tspan></text>
+      <text y="294">system<tspan x="307">| 1.2%</tspan></text>
+      <text y="316">audio<tspan x="307">| 0.9%</tspan></text>
+      <text y="338">service<tspan x="307">| 0.6%</tspan></text>
+      <text y="360">monitor<tspan x="307">| 0.4%</tspan></text>
+      <use xlink:href="#rule" y="382"/>
+      <text y="404">RAM<tspan x="295">45.700%</tspan></text><use xlink:href="#meter" x="47" y="404"/><text x="47" y="404">/////////</text>
+      <text y="426">Total.16.0 GB Used.7.3 GB SWAP.512.0 MB</text>
+      <text y="448">browser<tspan x="307">| 1.8 GB</tspan></text>
+      <text y="470">editor<tspan x="307">| 640.0 MB</tspan></text>
+      <text y="492">desktop<tspan x="307">| 420.0 MB</tspan></text>
+      <text y="514">service<tspan x="307">| 312.0 MB</tspan></text>
+      <text y="536">monitor<tspan x="307">| 224.0 MB</tspan></text>
+      <text y="558">terminal<tspan x="307">| 158.0 MB</tspan></text>
+      <use xlink:href="#rule" y="580"/>
+      <text y="602">GPU<tspan x="295">23.200%  |  38°C</tspan></text><use xlink:href="#meter" x="47" y="602"/><text x="47" y="602">/////</text>
+      <text y="624">renderer<tspan x="307">| 1.4 GB</tspan><tspan x="437">| 12.5%</tspan></text>
+      <text y="646">desktop<tspan x="307">| 640.0 MB</tspan><tspan x="437">| 5.0%</tspan></text>
+      <text y="668">browser<tspan x="307">| 384.0 MB</tspan><tspan x="437">| 3.2%</tspan></text>
+      <text y="690">editor<tspan x="307">| 192.0 MB</tspan><tspan x="437">| 1.5%</tspan></text>
+      <text y="712">terminal<tspan x="307">| 96.0 MB</tspan><tspan x="437">| 0.6%</tspan></text>
+      <text y="734">monitor<tspan x="307">| 48.0 MB</tspan><tspan x="437">| 0.4%</tspan></text>
+      <use xlink:href="#rule" y="756"/>
+      <text y="778">C:<tspan x="284">68.4%</tspan></text><use xlink:href="#meter" x="35" y="778"/><text x="35" y="778">//////////////</text>
+      <text y="800">F: 158.0 GB T: 500.0 GB | R: 0.0  W: 64.0 k</text>
+      <text y="822">D:<tspan x="284">37.5%</tspan></text><use xlink:href="#meter" x="35" y="822"/><text x="35" y="822">////////</text>
+      <text y="844">F: 500.0 GB T: 800.0 GB | R: 0.0  W: 0.0</text>
+      <text y="866">E:<tspan x="284">52.0%</tspan></text><use xlink:href="#meter" x="35" y="866"/><text x="35" y="866">//////////</text>
+      <text y="888">F: 120.0 GB T: 250.0 GB | R: 16.0 k  W: 0.0</text>
+      <text y="910">F:<tspan x="284">25.0%</tspan></text><use xlink:href="#meter" x="35" y="910"/><text x="35" y="910">/////</text>
+      <text y="932">F: 96.0 GB T: 128.0 GB | R: 0.0  W: 0.0</text>
+      <use xlink:href="#rule" y="954"/>
+      <text y="976">2 hours, 18 minutes, 34 seconds</text>
+      <text y="998">Connected  -Network DL 128.0 kb | UL 32.0 kb</text>
+      <text y="1020">Bin | F: 0, S: 0.0 MB</text>
+      <g fill="#a1b0b4"><text y="1042">CPU | Generic 6-Core Processor</text><text y="1064">GPU | Integrated Graphics / Graphics Adapter</text><text y="1086">MBD | Generic Mainboard</text></g>
+      <use xlink:href="#rule" y="1108"/>
+    </g>
+  </g>
+</svg>
