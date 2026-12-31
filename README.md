@@ -4,11 +4,12 @@
 
 **A text-only system monitor for your Windows desktop.**
 
-[![Rainmeter](https://img.shields.io/badge/Rainmeter-Skin-2374AB?style=flat-square)](https://www.rainmeter.net/)
+[![Beta 1](https://img.shields.io/badge/1.4.3.1-BETA%2001-70E000?style=flat-square)](https://github.com/NickOwennss/Plainext-Standalone/releases)
+[![Rainmeter](https://img.shields.io/badge/Rainmeter-4.5%2B-2374AB?style=flat-square)](https://www.rainmeter.net/)
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square)](https://www.microsoft.com/windows/)
-[![License](https://img.shields.io/badge/License-view%20terms-506070?style=flat-square)](./LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-506070?style=flat-square)](./LICENSE)
 
-[English](#english) · [Русский](#ru) · [Releases](https://github.com/NickOwennss/Plainext-Standalone/releases) · [Original project](https://github.com/Jax-Core/Plainext)
+[English](#english) · [Русский](#ru) · [Releases](https://github.com/NickOwennss/Plainext-Standalone/releases) · [Feedback / Отзывы](https://github.com/NickOwennss/Plainext-Standalone/issues/new/choose) · [Original project](https://github.com/Jax-Core/Plainext)
 
 <a href="./docs/assets/Plainext-Desktop.svg"><img src="./docs/assets/Plainext-Desktop.svg" width="100%" alt="Full desktop preview: Plainext on the right shows CPU, RAM, GPU, processes, disks, uptime, network, Recycle Bin and hardware details." /></a>
 
@@ -22,48 +23,54 @@
 
 Plainext shows live system stats as a column of text. See which processes are using the most memory, check disk activity during a download, or keep just the CPU and GPU readings in a corner of your desktop.
 
-This independent fork of [Jax-Core/Plainext](https://github.com/Jax-Core/Plainext) keeps the original text-based design and moves configuration into the skin itself.
+This independent fork of [Jax-Core/Plainext](https://github.com/Jax-Core/Plainext) keeps the original text-based design and moves configuration into the skin itself. **No JaxCore required.**
+
+> [!NOTE]
+> **Beta 1** is a test build. Look for `v1.4.3.1-beta.1` in [Releases](https://github.com/NickOwennss/Plainext-Standalone/releases). If the entry is not visible, the beta is not yet public. The installer and skin display `1.4.3.1`. The settings panel and calendar are in Russian.
 
 ### What you can monitor
 
 | Module | Readings |
 | :--- | :--- |
-| CPU & memory | Processor load and RAM usage |
+| CPU & memory | CPU load, core and thread counts, RAM and page file usage |
 | Graphics | GPU load and video memory usage |
-| Processes | Up to six top processes by CPU, RAM or GPU usage |
+| Processes | 1–16 rows per CPU, RAM or GPU section. CPU can match the physical core count, up to 16 rows. |
+| Temperatures | Optional CPU and GPU readings from LibreHardwareMonitor, with separate sensor selection |
 | Storage | Disk space and read/write speeds |
 | Network | Current download and upload speeds |
 | System | CPU, GPU and motherboard information, uptime and Recycle Bin status |
 
-### Install
+### Install Beta 1
 
-> [!IMPORTANT]
-> Use a **Standalone** package from [this fork’s Releases](https://github.com/NickOwennss/Plainext-Standalone/releases). **Code → Download ZIP** downloads the repository, which may contain the original JaxCore module. If no Standalone package is listed, there is no installer to download from this fork yet.
+Use Windows 10 or 11 and [Rainmeter 4.5+](https://www.rainmeter.net/). Some features run local Windows PowerShell scripts. If your organization blocks them, leave its security policies in place.
 
-1. Install and start [Rainmeter](https://www.rainmeter.net/) on Windows 10 or 11.
-2. Under **Assets**, download the Standalone `.rmskin` file. If it comes inside a ZIP, extract it first.
-3. Double-click the `.rmskin` file and select **Install**.
-4. If the skin does not appear, open **Manage Rainmeter → Skins**, expand `PlainextStandalone`, select the main `.ini` file and click **Load**.
+1. Start Rainmeter. If upgrading, unload the skin and settings panel, then move the existing `PlainextStandalone` folder outside `Skins` as a backup.
+2. Under **Assets** in the Beta 1 release, choose **one** package below. GitHub’s **Source code** archives and **Code → Download ZIP** contain the repository, not the installation package.
+3. If the skin does not appear, select **Refresh all** in Rainmeter, then **Manage → Skins → PlainextStandalone → Plainext.ini → Load**.
 
-<details>
-<summary>Manual installation from an unpacked Standalone build</summary>
-
-Copy the entire `PlainextStandalone` folder into your Rainmeter skins directory (normally `Documents\Rainmeter\Skins`). Check that `@Resources` is directly inside `PlainextStandalone`, not inside a second folder of the same name. In Rainmeter, click **Refresh all** and load the main skin.
-
-</details>
+| Package | How to install |
+| :--- | :--- |
+| `Plainext-Standalone-v1.4.3.1-beta.1.rmskin` | Double-click the file and select **Install**. |
+| `Plainext-Standalone-v1.4.3.1-beta.1.zip` | Extract the archive and copy only `PlainextStandalone` to your Rainmeter skins folder, normally `Documents\Rainmeter\Skins`. |
 
 ### Make it yours
 
-Open the skin’s settings panel to choose visible modules, switch between compact and full layouts, or align text to the left or right. You can also adjust the scale, font and colors, choose a 12- or 24-hour clock and replace the MS-DOS-style greeting with your own text.
+Right-click the skin and choose **Plainext · Настройки**. Choose visible modules, switch between compact and full layouts, or align text to the left or right. You can also adjust the scale, font and colors, choose a 12- or 24-hour clock and replace the MS-DOS-style greeting with your own text.
 
 <details>
-<summary>Optional: CPU and GPU temperatures in builds with LibreHardwareMonitor support</summary>
+<summary>Optional: CPU and GPU temperatures</summary>
 
-Temperature readings depend on the build and the sensors available on your hardware. [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases) is not required for the basic monitor.
+Start [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases) and check that it shows live temperatures for your hardware. Leave it running. In the skin settings, open **Температуры CPU / GPU → Обновить список**, select the sensors for your devices and click **Применить**.
 
-For builds that use its web server, start LibreHardwareMonitor and enable **Options → Remote Web Server → Run**. With the default port, open [127.0.0.1:8085/data.json](http://127.0.0.1:8085/data.json) on the same PC. Check that the response contains temperature readings for your hardware, then refresh the skin. Keep the server local; the skin does not need Internet access to read these sensors.
+The skin checks local `data.json` first, then LibreHardwareMonitor’s WMI data. If WMI is unavailable, use the web server **only if you can bind it to `127.0.0.1` or `localhost` before starting it**. Do not expose the port to the network. Check [data.json](http://127.0.0.1:8085/data.json) on the same PC and refresh the sensor list. If you change the default port, update `@Resources\LhmPort.txt` to match.
 
 </details>
+
+### Share your test results
+
+[Report compatibility](https://github.com/NickOwennss/Plainext-Standalone/issues/new?template=compatibility_report.yml) even if everything works. Include the beta tag, Windows and Rainmeter versions, and your CPU and GPU models. Remove usernames, computer names and private paths from screenshots and logs before posting.
+
+[Report a bug](https://github.com/NickOwennss/Plainext-Standalone/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/NickOwennss/Plainext-Standalone/issues/new?template=feature_request.yml)
 
 <a id="ru"></a>
 
@@ -73,46 +80,52 @@ For builds that use its web server, start LibreHardwareMonitor and enable **Opti
 
 Это независимый форк [Jax-Core/Plainext](https://github.com/Jax-Core/Plainext). Он сохраняет текстовый интерфейс оригинала, но настраивается через собственную панель. **Устанавливать JaxCore не нужно.**
 
+> [!NOTE]
+> **Beta 1** — тестовая сборка. Ищите `v1.4.3.1-beta.1` в разделе [Releases](https://github.com/NickOwennss/Plainext-Standalone/releases). Если записи нет, сборка ещё не опубликована. В установщике и скине указана версия `1.4.3.1`. Панель настроек и календарь — на русском языке.
+
 ### Что показывает скин
 
 | Модуль | Показатели |
 | :--- | :--- |
-| Процессор и память | Загрузка CPU и использование оперативной памяти |
+| Процессор и память | Загрузка CPU, число ядер и потоков, использование оперативной памяти и файла подкачки |
 | Видеокарта | Загрузка GPU и использование видеопамяти |
-| Процессы | До шести процессов с наибольшей нагрузкой на CPU, RAM или GPU |
+| Процессы | От 1 до 16 строк отдельно для CPU, RAM и GPU. Для CPU можно выбрать автоматический режим по числу физических ядер, но не более 16 строк. |
+| Температуры | Температуры CPU и GPU через LibreHardwareMonitor с отдельным выбором датчиков |
 | Диски | Место на дисках, скорость чтения и записи |
 | Сеть | Текущая скорость приёма и передачи данных |
 | Система | Сведения о процессоре, видеокарте и материнской плате, время работы системы и состояние корзины |
 
-### Установка
+### Установка Beta 1
 
-> [!IMPORTANT]
-> Ищите сборку **Standalone** в [релизах этого форка](https://github.com/NickOwennss/Plainext-Standalone/releases). Кнопка **Code → Download ZIP** скачивает исходники репозитория, среди которых может быть оригинальный модуль JaxCore. Если сборки Standalone в релизах нет, установщик в этом форке пока не опубликован.
+Понадобятся Windows 10 или 11 и [Rainmeter 4.5+](https://www.rainmeter.net/). Некоторые функции используют локальные скрипты Windows PowerShell. Если их запуск запрещён в вашей организации, не отключайте политики безопасности.
 
-1. Установите и запустите [Rainmeter](https://www.rainmeter.net/) в Windows 10 или 11.
-2. В разделе **Assets** скачайте файл Standalone с расширением `.rmskin`. Если он упакован в ZIP, сначала распакуйте архив.
-3. Дважды щёлкните по файлу `.rmskin` и нажмите **Установить**.
-4. Если скин не появился, откройте **Управление Rainmeter → Скины**, разверните `PlainextStandalone`, выберите основной файл `.ini` и нажмите **Загрузить**.
+1. Запустите Rainmeter. Если обновляете скин, выгрузите его и панель настроек. Переместите старую папку `PlainextStandalone` за пределы `Skins` в качестве резервной копии.
+2. В разделе **Assets** релиза Beta 1 выберите **один** из двух пакетов ниже. Архивы **Source code** и **Code → Download ZIP** содержат весь репозиторий, а не установочный пакет.
+3. Если скин не появился, нажмите в Rainmeter **Обновить всё**, затем откройте **Управление → Скины → PlainextStandalone → Plainext.ini → Загрузить**.
 
-<details>
-<summary>Ручная установка из распакованной сборки Standalone</summary>
-
-Скопируйте папку `PlainextStandalone` целиком в каталог скинов Rainmeter. По умолчанию это `Документы\Rainmeter\Skins`. Проверьте, что `@Resources` находится прямо внутри `PlainextStandalone`, без второй одноимённой папки. В Rainmeter нажмите **Обновить всё** и загрузите основной скин.
-
-</details>
+| Пакет | Как установить |
+| :--- | :--- |
+| `Plainext-Standalone-v1.4.3.1-beta.1.rmskin` | Дважды щёлкните по файлу и нажмите **Установить**. |
+| `Plainext-Standalone-v1.4.3.1-beta.1.zip` | Распакуйте архив и скопируйте только папку `PlainextStandalone` в каталог скинов Rainmeter, по умолчанию `Документы\Rainmeter\Skins`. |
 
 ### Настройка
 
-В панели настроек скина выберите нужные модули, включите компактный режим или выровняйте текст по левому либо правому краю. Там же можно изменить масштаб, шрифт и цвета, выбрать 12- или 24-часовой формат времени и заменить приветствие в стиле MS-DOS своим текстом.
+Нажмите правой кнопкой мыши по скину и выберите **Plainext · Настройки**. В панели можно выбрать модули, включить компактный режим или выровнять текст по левому либо правому краю. Там же можно изменить масштаб, шрифт и цвета, выбрать 12- или 24-часовой формат времени и заменить приветствие в стиле MS-DOS своим текстом.
 
 <details>
-<summary>Дополнительно: температуры CPU и GPU в сборках с поддержкой LibreHardwareMonitor</summary>
+<summary>Дополнительно: температуры CPU и GPU</summary>
 
-Доступность температур зависит от сборки и датчиков оборудования. Для базового мониторинга [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases) не нужен.
+Запустите [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases) и убедитесь, что он показывает текущие температуры устройств. Оставьте программу запущенной. В настройках скина откройте **Температуры CPU / GPU → Обновить список**, выберите датчики нужных устройств и нажмите **Применить**.
 
-Если сборка получает данные через веб-сервер, запустите LibreHardwareMonitor и включите **Options → Remote Web Server → Run**. При стандартном порте откройте на том же компьютере [127.0.0.1:8085/data.json](http://127.0.0.1:8085/data.json). Убедитесь, что в ответе есть показания температуры нужного устройства, затем обновите скин. Для чтения датчиков достаточно локального подключения. Открывать доступ к серверу из интернета не нужно.
+Скин сначала проверяет локальный `data.json`, затем обращается к WMI LibreHardwareMonitor. Если WMI недоступен, включайте веб-сервер **только если до запуска можно ограничить его адресом `127.0.0.1` или `localhost`**. Не открывайте порт для доступа из сети. Проверьте [data.json](http://127.0.0.1:8085/data.json) на том же компьютере и обновите список датчиков. Если изменили порт, укажите тот же номер в `@Resources\LhmPort.txt`.
 
 </details>
+
+### Как сообщить о результатах тестирования
+
+[Отправьте отчёт о совместимости](https://github.com/NickOwennss/Plainext-Standalone/issues/new?template=compatibility_report.yml), даже если всё работает. Укажите тег сборки, версии Windows и Rainmeter, модели процессора и видеокарт. Перед публикацией скройте на скриншотах и в журналах имена пользователей, названия компьютеров и личные пути к файлам.
+
+[Сообщить об ошибке](https://github.com/NickOwennss/Plainext-Standalone/issues/new?template=bug_report.yml) · [Предложить улучшение](https://github.com/NickOwennss/Plainext-Standalone/issues/new?template=feature_request.yml)
 
 ---
 
