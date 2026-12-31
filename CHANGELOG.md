@@ -6,9 +6,9 @@
 
 ## English
 
-### 1.4.3.1 — Beta 1 · Unreleased
+### 1.4.3.1 — Beta 1 · 2026-12-31
 
-Planned tag: `v1.4.3.1-beta.1`. This is the first build prepared for public beta testing. The skin version remains `1.4.3.1`.
+[Download `v1.4.3.1-beta.1`](https://github.com/NickOwennss/Plainext-Standalone/releases/tag/v1.4.3.1-beta.1), the first public beta of Plainext Standalone. The skin version remains `1.4.3.1`.
 
 **What changed since 1.4.3**
 
@@ -44,9 +44,9 @@ These entries describe development milestones, not separate public GitHub releas
 
 ## Русский
 
-### 1.4.3.1 — Beta 1 · Не опубликовано
+### 1.4.3.1 — Beta 1 · 2026-12-31
 
-Планируемый тег: `v1.4.3.1-beta.1`. Это первая сборка, подготовленная для публичного бета-тестирования. Версия самого скина остаётся `1.4.3.1`.
+[Скачать `v1.4.3.1-beta.1`](https://github.com/NickOwennss/Plainext-Standalone/releases/tag/v1.4.3.1-beta.1) — первую публичную бета-версию Plainext Standalone. Версия самого скина остаётся `1.4.3.1`.
 
 **Что изменилось по сравнению с 1.4.3**
 
